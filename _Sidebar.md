@@ -1,1 +1,1 @@
-1. [Create a Server at Scaleway](https://github.com/DieterReuter/website-perlan/wiki/Use-Scaleway-to-host-the-website)
+* [Create a Server at Scaleway](https://github.com/DieterReuter/website-perlan/wiki/Use-Scaleway-to-host-the-website)
