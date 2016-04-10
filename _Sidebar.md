@@ -1,1 +1,1 @@
-Test
+1. Create a Server at Scaleway
